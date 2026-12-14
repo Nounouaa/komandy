@@ -9,7 +9,7 @@ import { AvatarService } from '../../core/services/avatar';
 @Component({
   selector: 'app-amis',
   standalone: true,
-  imports: [CommonModule, FormsModule, RouterLink],
+  imports: [CommonModule, FormsModule],
   templateUrl: './amis.html',
   styleUrl: './amis.css',
 })

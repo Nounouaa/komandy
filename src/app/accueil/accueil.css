@@ -1,5 +1,63 @@
 /* CSS - Version Ultra Premium avec correction du padding */
 
+
+
+
+/* ===== AJOUTS POUR LES ICÔNES SVG ===== */
+
+/* Alignement des SVG dans le badge */
+.hero-badge svg {
+    flex-shrink: 0;
+}
+
+.badge-icon svg {
+    display: block;
+    stroke: #ffffff;
+}
+
+/* Alignement des SVG dans les boutons */
+.btn-primary-gradient svg,
+.btn-outline-premium svg {
+    flex-shrink: 0;
+    vertical-align: middle;
+    position: relative;
+    z-index: 1;
+}
+
+/* Le texte des boutons doit rester au-dessus du ::before */
+.btn-primary-gradient,
+.btn-outline-premium {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Alignement des SVG dans les tags de slide */
+.slide-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.slide-tag svg {
+    flex-shrink: 0;
+    stroke: currentColor;
+}
+
+/* Étoiles SVG */
+.rating-stars {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    color: #ffd93d;
+    line-height: 1;
+}
+
+.rating-stars svg {
+    display: block;
+    flex-shrink: 0;
+}
+
 .hero {
     min-height: 85vh;
     display: flex;
